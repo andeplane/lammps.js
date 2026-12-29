@@ -1,6 +1,6 @@
 {
   "name": "lammps.js",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "description": "Run LAMMPS directly in the browser — a WebAssembly build with TypeScript-ready bindings.",
   "license": "GPL-2.0-only",
   "repository": {
